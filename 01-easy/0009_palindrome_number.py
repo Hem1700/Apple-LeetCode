@@ -10,8 +10,12 @@ Hint:
     Reverse the lower half and compare with the upper half. Negatives are never palindromes.
 """
 def is_palindrome_num(x: int) -> bool:
-    # Your code here
-    pass
+    word = list(str(x))
+    if word == word[::-1]:
+        return True
+    else:
+        return False
+
 
 
 if __name__ == "__main__":
